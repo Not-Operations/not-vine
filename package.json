@@ -1,0 +1,48 @@
+{
+  "name": "not-vine",
+  "version": "0.1.0",
+  "description": "Unofficial command-line tool for Filevine API integrations",
+  "license": "Apache-2.0",
+  "private": false,
+  "type": "commonjs",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Not-Operations/not-vine.git"
+  },
+  "bin": {
+    "not-vine": "bin/not-vine.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "NOTICE"
+  ],
+  "keywords": [
+    "filevine",
+    "not-vine",
+    "command-line",
+    "terminal",
+    "legal",
+    "law-firm",
+    "case-management",
+    "api",
+    "cli"
+  ],
+  "scripts": {
+    "check": "npm run check:syntax && npm test",
+    "check:security": "npm audit --audit-level=high",
+    "check:syntax": "node --check bin/not-vine.js && node --check src/*.js && node --check test/*.test.js",
+    "dev": "node bin/not-vine.js",
+    "pack:check": "npm pack --dry-run",
+    "start": "node bin/not-vine.js",
+    "test": "node --test test/*.test.js"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
